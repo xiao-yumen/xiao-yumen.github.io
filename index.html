@@ -1,0 +1,47 @@
+<!doctype html><html lang="zh-CN"><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><title>山海之间</title>
+<style>
+*{box-sizing:border-box}body{--ink:#1a3735;--paper:#f4f3eb;--card:#fffef9;--accent:#ac4729;margin:auto;width:min(1100px,92%);background:var(--paper);color:var(--ink);font:16px/1.8 system-ui,sans-serif}body.dark{--ink:#e3eee6;--paper:#102422;--card:#1b3432;--accent:#ffae87}header,nav,footer{display:flex;align-items:center;gap:20px;flex-wrap:wrap}header,footer{padding:26px 0;justify-content:space-between}a,button{color:inherit;text-decoration:none;cursor:pointer}button{background:none;border:1px solid;border-radius:30px;padding:6px 16px;font:inherit}a:hover,nav .active,summary:hover,small{color:var(--accent)}strong{font: bold 26px Georgia}strong:before{content:"✳ ";color:var(--accent)}small,footer{font:13px/2 monospace;letter-spacing:1px}main{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}section{grid-column:span 6;background:var(--card);border-radius:22px;padding:clamp(22px,3vw,40px);overflow:hidden}section.half{grid-column:span 3}section.third{grid-column:span 2}h1,h2,p{margin:0 0 14px}h1{font:600 clamp(36px,6vw,76px)/1.2 Georgia,serif;letter-spacing:-2px}h2{font-size:24px}p{max-width:42em}#hero{position:relative;isolation:isolate;min-height:370px;color:#163b39;padding:5%;background:#fbe8cc}svg{display:block;width:100%}#hero svg{position:absolute;inset:0;height:100%;z-index:-1}#hero a{display:inline-block;background:#143c39;color:white;border-radius:32px;padding:9px 22px;margin-top:12px}.row,details{display:block;border-top:1px solid #8884;padding:15px 0}summary{cursor:pointer;font-weight:bold}details p{margin:16px 0}figure{margin:0 0 18px}img{max-width:100%}figure svg,img{border-radius:14px}output{display:block;font-size:42px;font-variant-numeric:tabular-nums}#board{display:grid;grid-template-columns:repeat(3,72px);gap:6px;margin:16px 0}#board button{height:70px;border-radius:12px;font-size:24px}footer{opacity:.75}blockquote{margin:0;font:22px/1.7 Georgia,serif} @media(max-width:800px){section.half,section.third{grid-column:span 6}nav{order:3;gap:6px;width:100%;display:grid;grid-template-columns:repeat(5,1fr);font-size:14px;text-align:center}header{gap:12px}#hero{min-height:390px;padding:26px 20px}#hero svg{height:65%;top:auto}#hero p{max-width:16em}}
+</style>
+<header><a href="#home"><strong></strong></a><nav></nav><button id="theme" aria-label="切换明暗模式">◐</button></header>
+<main></main><footer></footer>
+<script>
+const d={"name":"Yumen","intro":"写点文字，做些小工具，收藏沿途的风景。","about":"这里收着我的文章、作品和一些还在试验中的点子。欢迎随意逛逛。","github":"xiao-yumen","giscus":null,"notes":["给今天留一个小问题：如果只能用一种颜色记住今天，你会选哪一种？"],"timeline":[["2026.12","个人网站第一版搭建完成"]],"links":[["开放图书馆","https://openlibrary.org/"],["每日天文一图","https://apod.nasa.gov/apod/astropix.html"],["中国色","https://www.zhongguose.com/"]],"projects":[["山海之间","用代码画出层叠山峦。点击切换天色。","#art"],["专注时钟","给一件小事留出 25 分钟。","#lab"]],"photos":[],"posts":[["../../posts/2026-12-15.md","# 给第一篇文章留一点空白\n\n一张白纸有时比写满字的纸更难下笔。建一个自己的小站，也有点像这样。\n\n不妨先从三个问题开始。今天看见了什么？有什么事值得再试一次？下一次回到这里，想给自己看什么？\n\n哪怕只写下一句话，也算留下了今天的坐标。\r\n"]]};
+const q=s=>document.querySelector(s), esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;'),url=s=>/^(https:\/\/|#|photos\/)/.test(s)?esc(s):'#home';
+const pages={home:'首页',blog:'博客',photos:'相册',notes:'碎碎念',projects:'作品',lab:'实验室',links:'收藏',timeline:'时间轴',guest:'留言',about:'关于',art:'山海之间'};
+q('strong').textContent=d.name;q('footer').textContent='© '+new Date().getFullYear()+' '+d.name+'  /  山海之间';
+function theme(v){document.body.classList.toggle('dark',v);try{localStorage.theme=v?'dark':'light'}catch{}}
+try{theme(localStorage.theme==='dark')}catch{}
+q('#theme').onclick=()=>theme(!document.body.classList.contains('dark'));
+let palette=0;
+function art(i){
+const [sky,sun,a,b,c]=[['#fbe8cc','#ed8157','#c7ceae','#73a39a','#245953'],['#dfedfa','#fffbea','#9ebdd3','#648ca6','#234564'],['#323557','#ffdf9c','#656590','#494572','#232644']][i];
+return `<svg viewBox="0 0 1100 390" preserveAspectRatio="none" role="img" aria-label="日光下的山峦和湖面"><rect width="1100" height="390" fill="${sky}"/><circle cx="850" cy="125" r="73" fill="${sun}"/><path fill="${a}" d="M0 310L420 270 630 169 672 181 740 139 890 231 1100 92V390H0"/><path fill="${b}" d="M0 320Q230 225 460 293L695 219 806 246 950 148 988 154 1100 116V390H0"/><path fill="${sky}" opacity=".8" d="M0 294H1100V390H0"/><path stroke="${sun}" stroke-width="4" d="M795 303h108m-90 10h78m-54 11h35m-49 13h60"/><path fill="${c}" d="M0 258Q130 264 255 304T602 359L380 390H0M1100 205Q990 254 932 282L730 312 1100 332M1100 339L610 390H1100"/><path stroke="${c}" fill="none" stroke-width="3" d="M663 97q10 0 15 9q4-10 14-12m-72 36q7 0 10 6q4-7 11-8"/></svg>`}
+const box=(k,s,cls='')=>`<section class="${cls}"><small>${String(Object.keys(pages).indexOf(k)).padStart(2,"0")} / ${k.toUpperCase()}</small><h2><a href="#${k}">${pages[k]} ↗</a></h2>${s}</section>`;
+const rows=arr=>arr.map(([t,s,u])=>`<a class="row" href="${url(u)}"><b>${esc(t)} ↗</b><br>${esc(s)}</a>`).join('');
+const blog=d.posts.map(([path,raw])=>{const [title,...body]=raw.trim().split(/\r?\n/);return '<details><summary>'+esc(title.replace(/^# /,''))+'</summary><small>'+esc(path.split('/').pop().replace('.md',''))+'</small>'+body.filter(Boolean).map(x=>'<p>'+esc(x)+'</p>').join('')+'</details>'}).join('');
+const note=d.notes.map(x=>'<blockquote class="row">'+esc(x)+'</blockquote>').join('');
+let remaining=1500,end=0,score=0;
+function tick(){if(end){remaining=Math.max(0,Math.ceil((end-Date.now())/1000));if(!remaining)end=0}if(q('output')){q('output').textContent=remaining?String(Math.floor(remaining/60)).padStart(2,'0')+':'+String(remaining%60).padStart(2,'0'):'专注完成';q('#go').textContent=end?'暂停':'开始'}}
+setInterval(tick,250);
+function render(){
+const k=Object.hasOwn(pages,location.hash.slice(1))?location.hash.slice(1):'home';
+document.title=pages[k]+' · '+d.name;
+q('nav').innerHTML=Object.keys(pages).slice(0,-1).map(x=>`<a class="${x===k?'active':''}" href="#${x}">${pages[x]}</a>`).join('');
+const content={
+home:`<section id="hero">${art(0)}<small>PERSONAL JOURNAL　 /　个人小站</small><h1>Hi, I'm ${esc(d.name)}.</h1><p>${esc(d.intro)}</p><a href="#about">认识我　↗</a></section>`+box('blog',blog,'half')+box('notes',note,'half')+box('projects',rows(d.projects),'third')+box('photos','<a href="#photos">'+art(1)+'</a>','third')+box('lab','<a class="row" href="#lab">◷　25 分钟专注时钟</a><a class="row" href="#lab">✳　找不同小游戏</a>','third'),
+blog,notes:note,projects:rows(d.projects),about:'<p>'+esc(d.about)+'</p>'+(d.github?rows([['GitHub',d.github,'https://github.com/'+d.github]]):''),
+photos:d.photos.length?d.photos.map(([src,t])=>'<figure><img loading="lazy" src="'+url(src)+'" alt="'+esc(t)+'"><figcaption>'+esc(t)+'</figcaption></figure>').join(''):['暖阳','晴空','月夜'].map((t,i)=>'<figure>'+art(i)+'<figcaption>插画练习 · '+t+'</figcaption></figure>').join(''),
+timeline:d.timeline.map(([date,t])=>'<p class="row">'+esc(date)+'　'+esc(t)+'</p>').join(''),links:rows(d.links.map(([t,u])=>[t,u,u])),
+guest:d.giscus?'<div class="giscus"></div>':'留言区暂未开放。',
+art:'<figure>'+art(palette)+'</figure><button id="switch">切换天色</button>',
+lab:'<h3>专注时钟</h3><output></output><button id="go">开始</button> <button id="reset">重置</button><h3>找不同 · 找到唯一的空心星</h3><div id="board"></div><span id="score"></span>'
+};
+q('main').innerHTML=k==='home'?content.home:box(k,content[k]);
+if(k==='art')q('#switch').onclick=()=>{palette=(palette+1)%3;q('figure').innerHTML=art(palette)};
+if(k==='lab'){tick();q('#go').onclick=()=>{if(!remaining)remaining=1500;end=end?0:Date.now()+remaining*1000;tick()};q('#reset').onclick=()=>{remaining=1500;end=0;tick()};
+function game(){const target=Math.floor(Math.random()*9);q('#score').textContent='连续答对 '+score+' 次';q('#board').replaceChildren();for(let i=0;i<9;i++){let b=document.createElement('button');b.textContent=i===target?'☆':'★';b.onclick=()=>{score=i===target?score+1:0;game()};q('#board').append(b)}}game()}
+if(k==='guest'&&d.giscus){const s=document.createElement('script');s.src='https://giscus.app/client.js';s.crossOrigin='anonymous';for(const [key,v] of Object.entries(d.giscus))s.setAttribute('data-'+key,v);q('.giscus').append(s)}
+window.scrollTo(0,0)}
+window.onhashchange=render;render();
+</script></html>
+
