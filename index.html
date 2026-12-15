@@ -42,7 +42,7 @@ guest:d.giscus?'<div class="giscus"></div>':'留言区暂未开放。',
 art:'<figure>'+art(palette)+'</figure><button id="switch">切换天色</button>',
 lab:'<h3>专注时钟</h3><output></output><button id="go">开始</button> <button id="reset">重置</button><h3>找不同 · 找到唯一的空心星</h3><div id="board"></div><span id="score"></span>'
 };
-q('main').innerHTML=k==='home'?content.home:box(k,content[k]);
+q('main').innerHTML=k==='media'?media('audio','音频')+media('video','视频'):k==='home'?content.home:box(k,content[k]);
 if(k==='art')q('#switch').onclick=()=>{palette=(palette+1)%3;q('figure').innerHTML=art(palette)};
 if(k==='lab'){tick();q('#go').onclick=()=>{if(!remaining)remaining=1500;end=end?0:Date.now()+remaining*1000;tick()};q('#reset').onclick=()=>{remaining=1500;end=0;tick()};
 function game(){const target=Math.floor(Math.random()*9);q('#score').textContent='连续答对 '+score+' 次';q('#board').replaceChildren();for(let i=0;i<9;i++){let b=document.createElement('button');b.textContent=i===target?'☆':'★';b.onclick=()=>{score=i===target?score+1:0;game()};q('#board').append(b)}}game()}
