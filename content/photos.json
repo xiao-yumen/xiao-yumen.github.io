@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "title": "亨利·马蒂斯 · 蓝色窗户",
+      "image": "/uploads/blue.webp"
+    },
+    {
+      "title": "沈周 · 京口送别图",
+      "image": "/uploads/farewell.webp"
+    },
+    {
+      "title": "苏轼 · 寒食帖",
+      "image": "/uploads/cold.webp"
+    }
+  ]
+}
