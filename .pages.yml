@@ -81,7 +81,37 @@ content:
           - name: image
             label: 图片
             type: image
-            required: true
+            required: false
+          - name: region
+            label: 地区
+            type: select
+            options:
+              values: ["中国", "外国"]
+          - name: kind
+            label: 门类
+            type: select
+            options:
+              values: ["书法", "绘画"]
+          - name: remote
+            label: 远程图片
+            type: string
+            required: false
+          - name: backup
+            label: 备用图源
+            type: string
+            required: false
+          - name: era
+            label: 年代
+            type: string
+            required: false
+          - name: description
+            label: 简介
+            type: text
+            required: false
+          - name: source
+            label: 馆藏链接
+            type: string
+            required: false
   - name: media
     label: 影音
     type: file
