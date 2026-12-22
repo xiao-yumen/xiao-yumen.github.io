@@ -1,0 +1,171 @@
+media:
+  input: uploads
+  output: /uploads
+content:
+  - name: posts
+    label: 博客
+    type: file
+    path: content/posts.json
+    fields:
+      - name: items
+        label: 博客
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: 标题
+            type: string
+            required: true
+          - name: date
+            label: 日期（如 2026-12-16）
+            type: string
+            required: true
+          - name: body
+            label: 正文（空行分段）
+            type: text
+            required: true
+  - name: notes
+    label: 碎碎念
+    type: file
+    path: content/notes.json
+    fields:
+      - name: items
+        label: 碎碎念
+        type: object
+        list: true
+        fields:
+          - name: body
+            label: 内容
+            type: text
+            required: true
+  - name: books
+    label: 完本著作
+    type: file
+    path: content/books.json
+    fields:
+      - name: items
+        label: 完本著作
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: 书名
+            type: string
+            required: true
+          - name: description
+            label: 简介
+            type: text
+            required: false
+          - name: file
+            label: 上传作品（可选）
+            type: file
+            required: false
+          - name: link
+            label: 外部链接（https://）
+            type: string
+            required: false
+  - name: photos
+    label: 相册
+    type: file
+    path: content/photos.json
+    fields:
+      - name: items
+        label: 相册
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: 标题
+            type: string
+            required: true
+          - name: image
+            label: 图片
+            type: image
+            required: false
+          - name: region
+            label: 地区
+            type: select
+            options:
+              values: ["中国", "外国"]
+          - name: kind
+            label: 门类
+            type: select
+            options:
+              values: ["书法", "绘画"]
+          - name: remote
+            label: 远程图片
+            type: string
+            required: false
+          - name: backup
+            label: 备用图源
+            type: string
+            required: false
+          - name: era
+            label: 年代
+            type: string
+            required: false
+          - name: description
+            label: 简介
+            type: text
+            required: false
+          - name: source
+            label: 馆藏链接
+            type: string
+            required: false
+  - name: media
+    label: 影音
+    type: file
+    path: content/media.json
+    fields:
+      - name: items
+        label: 影音
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: 标题
+            type: string
+            required: true
+          - name: type
+            label: 作品类型
+            type: select
+            required: true
+            options:
+              values:
+                - value: audio
+                  label: 音频
+                - value: video
+                  label: 视频
+          - name: description
+            label: 简介
+            type: text
+            required: false
+          - name: file
+            label: 上传音频或视频（可选）
+            type: file
+            required: false
+          - name: link
+            label: 外部链接（https://）
+            type: string
+            required: false
+  - name: profile
+    label: 个人资料
+    type: file
+    path: content/profile.json
+    fields:
+      - name: name
+        label: 站名
+        type: string
+        required: true
+      - name: intro
+        label: 首页介绍
+        type: text
+        required: true
+      - name: about
+        label: 关于我
+        type: text
+        required: true
+      - name: github
+        label: GitHub 用户名
+        type: string
+        required: false
