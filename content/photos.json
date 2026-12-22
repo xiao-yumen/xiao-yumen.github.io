@@ -1,0 +1,146 @@
+{
+  "items": [
+    {
+      "title": "亨利·马蒂斯 · 蓝色窗户",
+      "image": "/uploads/blue.webp",
+      "description": "窗框把室内和室外分开，蓝色却把两边连了起来。看看桌上的物件，再看看窗外的树，远近似乎只隔着一层薄薄的颜色。",
+      "region": "外国",
+      "kind": "绘画"
+    },
+    {
+      "title": "沈周 · 京江送别图",
+      "source": "https://www.dpm.org.cn/collection/paint/234366.html",
+      "era": "明代",
+      "description": "沈周等人在京江为即将赴叙州任职的吴愈送行。沿着画卷看过岸边的送行人，再望向开阔的江面，离别的意味便慢慢浮现。",
+      "remote": "https://img.dpm.org.cn/Uploads/tupianyingxiang/%E6%B2%88%E5%91%A8%E4%BA%AC%E6%B1%9F%E9%80%81%E5%88%AB%E5%9B%BE%E5%8D%B7.jpg",
+      "region": "中国",
+      "kind": "绘画"
+    },
+    {
+      "title": "苏轼 · 寒食帖",
+      "image": "/uploads/cold.webp",
+      "description": "苏轼在黄州写下两首寒食诗。顺着行气看下去，字形忽大忽小，墨色时浓时淡，诗里的情绪也有了可见的起伏。",
+      "region": "中国",
+      "kind": "书法"
+    },
+    {
+      "title": "米友仁 · 云山图",
+      "era": "南宋 · 1130 年",
+      "description": "山的轮廓在云雾里时隐时现。顺着横卷看过去，墨色最淡的地方，恰好把近岸和远山隔开了。",
+      "source": "https://www.clevelandart.org/art/1933.220",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/3/30/Clevelandart_1933.220.jpg",
+      "backup": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_print.jpg",
+      "region": "中国",
+      "kind": "绘画"
+    },
+    {
+      "title": "普明（雪窗） · 风竹图",
+      "era": "元代 · 14 世纪",
+      "description": "竹叶成簇向一侧倾斜，细枝随之弯下。画里找不到风的形状，沿着叶尖的方向却能感觉到它。",
+      "source": "https://www.clevelandart.org/art/1953.246",
+      "remote": "https://openaccess-cdn.clevelandart.org/1953.246/1953.246_web.jpg",
+      "backup": "https://openaccess-cdn.clevelandart.org/1953.246/1953.246_print.jpg",
+      "region": "中国",
+      "kind": "绘画"
+    },
+    {
+      "title": "董其昌 · 青弁图",
+      "era": "明代 · 1617 年",
+      "description": "山石一层叠一层，几乎填满整幅立轴。试着从山脚向上看，笔墨的疏密变化会让山势时而逼近，时而退远。",
+      "source": "https://www.clevelandart.org/art/1980.10",
+      "remote": "https://openaccess-cdn.clevelandart.org/1980.10/1980.10_print.jpg",
+      "backup": "https://openaccess-cdn.clevelandart.org/1980.10/1980.10_web.jpg",
+      "region": "中国",
+      "kind": "绘画"
+    },
+    {
+      "title": "八大山人 · 鱼石图",
+      "era": "清代 · 17 世纪中后期",
+      "description": "鱼与石之间留着大片空白。没有画出水纹，几尾鱼的朝向与间距却让人感到水流，也让画面有了几分幽默。",
+      "source": "https://www.clevelandart.org/art/1953.247",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Bada_Shanren_%28Chinese%2C_1626-1705%29_-_Fish_and_Rocks_-_1953.247_-_Cleveland_Museum_of_Art.jpg",
+      "backup": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_print.jpg",
+      "region": "中国",
+      "kind": "绘画"
+    },
+    {
+      "title": "恽寿平 · 五色芍药图",
+      "era": "清代 · 1685 年",
+      "description": "花瓣的边缘由颜色深浅自然分出。把目光从盛开的花移向旁边的叶片，会发现冷暖相衬，让花色显得格外鲜活。",
+      "source": "https://www.clevelandart.org/art/1967.192",
+      "remote": "https://openaccess-cdn.clevelandart.org/1967.192/1967.192_print.jpg",
+      "backup": "https://openaccess-cdn.clevelandart.org/1967.192/1967.192_web.jpg",
+      "region": "中国",
+      "kind": "绘画"
+    },
+    {
+      "title": "克劳德·莫奈 · 睡莲（百子莲）",
+      "era": "法国 · 约 1915—1926 年",
+      "description": "莫奈把地平线留在画外。看着浮在水面的叶子，再看叶子之间的倒影，视线便在池水和天空之间来回移动。",
+      "source": "https://www.clevelandart.org/art/1960.81",
+      "remote": "https://openaccess-cdn.clevelandart.org/1960.81/1960.81_web.jpg",
+      "backup": "https://openaccess-cdn.clevelandart.org/1960.81/1960.81_print.jpg",
+      "region": "外国",
+      "kind": "绘画"
+    },
+    {
+      "title": "文森特·梵高 · 圣雷米附近阿尔皮耶山的两棵白杨",
+      "era": "法国圣雷米 · 1889 年",
+      "description": "两棵白杨把视线带向天空。树冠、山坡和云层里的短笔触各有走向，远远看去，整片风景仿佛在同一阵风里起伏。",
+      "source": "https://www.clevelandart.org/art/1958.32",
+      "remote": "https://openaccess-cdn.clevelandart.org/1958.32/1958.32_web.jpg",
+      "backup": "https://openaccess-cdn.clevelandart.org/1958.32/1958.32_print.jpg",
+      "region": "外国",
+      "kind": "绘画"
+    },
+    {
+      "title": "威廉·特纳 · 英国议会大厦的火灾",
+      "era": "英国 · 1835 年",
+      "description": "画的是 1834 年 10 月 16 日伦敦的火灾。火光映入泰晤士河，水面把橙黄色的光推向近处，岸边的人影显得格外小。",
+      "source": "https://www.clevelandart.org/art/1942.647",
+      "remote": "https://openaccess-cdn.clevelandart.org/1942.647/1942.647_web.jpg",
+      "backup": "https://openaccess-cdn.clevelandart.org/1942.647/1942.647_print.jpg",
+      "region": "外国",
+      "kind": "绘画"
+    },
+    {
+      "title": "皮埃尔-奥古斯特·雷诺阿 · 罗曼·拉科肖像",
+      "era": "法国 · 1864 年",
+      "description": "女孩安静地望向画外。脸颊上柔和的明暗和衣裙上细碎的亮色形成对照，让人先注意到她的神情，再看到衣料的质感。",
+      "source": "https://www.clevelandart.org/art/1942.1065",
+      "remote": "https://openaccess-cdn.clevelandart.org/1942.1065/1942.1065_print.jpg",
+      "backup": "https://openaccess-cdn.clevelandart.org/1942.1065/1942.1065_web.jpg",
+      "region": "外国",
+      "kind": "绘画"
+    },
+    {
+      "title": "亨利·卢梭 · 虎与水牛之斗",
+      "era": "法国 · 1908 年",
+      "description": "层层叠叠的叶片像一幅密实的帷幕。顺着叶片的缝隙寻找虎纹和牛角，才会发现这片丛林里正在发生的搏斗。",
+      "source": "https://www.clevelandart.org/art/1949.186",
+      "remote": "https://openaccess-cdn.clevelandart.org/1949.186/1949.186_web.jpg",
+      "backup": "https://openaccess-cdn.clevelandart.org/1949.186/1949.186_print.jpg",
+      "region": "外国",
+      "kind": "绘画"
+    },
+    {
+      "title": "颜真卿 · 祭侄文稿",
+      "era": "唐代 · 758 年",
+      "description": "颜真卿为在安史之乱中遇难的侄儿颜季明写下这篇祭文。顺着行文细看，圈改与重写的痕迹清晰可见，越往后，笔画越显急切。",
+      "source": "https://digitalarchive.npm.gov.tw/opendata/Pub/Detail/3?dep=P&mode=full",
+      "remote": "https://upload.wikimedia.org/wikipedia/commons/7/70/Yan_Zhenqing_-_Draft_of_a_Requiem_to_My_Nephew.jpg",
+      "region": "中国",
+      "kind": "书法"
+    },
+    {
+      "title": "黄庭坚 · 松风阁诗稿",
+      "era": "北宋 · 1102 年",
+      "description": "台北故宫博物院以《自书松风阁诗》著录此卷。黄庭坚写登阁所见，也写夜雨和松声。留意那些向外伸展的长笔画，它们穿插在行间，让紧密的字心有了舒展的余地。",
+      "source": "https://digitalarchive.npm.gov.tw/opendata/Pub/Detail/43?dep=P&mode=full",
+      "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/%E9%BB%84%E5%BA%AD%E5%9D%9A_%E6%9D%BE%E9%A3%8E%E9%98%81%E8%AF%97.jpg/3840px-%E9%BB%84%E5%BA%AD%E5%9D%9A_%E6%9D%BE%E9%A3%8E%E9%98%81%E8%AF%97.jpg",
+      "backup": "https://upload.wikimedia.org/wikipedia/commons/2/28/%E9%BB%84%E5%BA%AD%E5%9D%9A_%E6%9D%BE%E9%A3%8E%E9%98%81%E8%AF%97.jpg",
+      "region": "中国",
+      "kind": "书法"
+    }
+  ]
+}
