@@ -1,0 +1,25 @@
+/* 24 点和数独共享网站配色、深色模式和响应式网格。 */
+.game-picker{grid-column:1/-1;display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 -8px}
+.game-picker a{padding:6px 16px;border-radius:22px;border:1px solid #8995}
+.game-picker a.active{background:var(--ink);color:var(--card);border-color:var(--ink)}
+#game24{padding:clamp(18px,4vw,40px)}
+.g24-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.g24-head h2{margin:4px 0 8px}.g24-head p{max-width:560px}
+.g24-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(6px,2vw,18px);max-width:600px;margin:24px auto}
+#game24 .g24-card{aspect-ratio:3/4;min-height:90px;border:1px solid #8998;border-radius:12px;background:#fffdf7;color:#263d38;display:grid;grid-template-rows:auto 1fr auto;padding:8px;box-shadow:0 4px 10px #0001;text-align:center}
+#game24 .g24-card.red{color:#a23d35}
+.g24-card span:first-child{text-align:left}.g24-card span:last-child{text-align:right}
+.g24-card b{align-self:center;font:700 clamp(26px,6vw,56px)/1 Georgia,serif}
+#game24 button:hover:not(:disabled){color:var(--accent);border-color:var(--accent)}
+#game24 button:focus-visible,#game24 input:focus-visible,.game-picker a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.g24-form{max-width:600px;margin:auto}.g24-form label{display:block;font-weight:600;margin-bottom:6px}
+#g24-input{width:100%;border:1px solid #8998;border-radius:12px;padding:12px;background:var(--paper);color:var(--ink);font:clamp(18px,4vw,24px)/1.5 system-ui,sans-serif}
+.g24-operators{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:12px 0}
+#game24 .g24-operators button{padding:8px 0;border-radius:10px;min-height:42px}
+.g24-actions{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+#game24 .g24-primary{background:var(--ink);color:var(--card);border-color:var(--ink)}
+.g24-result,.g24-solution,.g24-foot{max-width:600px;margin:12px auto 0}
+.g24-result{min-height:1.8em;font-weight:600}.g24-result[data-tone=good]{color:var(--accent)}.g24-result[data-tone=wrong]{color:var(--accent)}
+.g24-solution:not([hidden]){padding:12px;border:1px dashed #8998;border-radius:10px;font-size:19px;overflow-wrap:anywhere}
+.g24-foot{font-size:13px;opacity:.8}
+@media(max-width:420px){#game24{padding:16px}.g24-cards{gap:6px}.g24-head p{font-size:14px}.g24-actions button{padding:6px 11px}}
